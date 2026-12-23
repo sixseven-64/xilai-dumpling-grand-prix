@@ -1,5 +1,9 @@
 # 熙来饺子大奖赛 · Dumpling Grand Prix
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/sixseven-64/xilai-dumpling-grand-prix/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/sixseven-64/xilai-dumpling-grand-prix/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 A complete, original kart racer that plays offline in a desktop browser from
 static files — built for the make.fun bounty
 "Make the best kart racer game":
